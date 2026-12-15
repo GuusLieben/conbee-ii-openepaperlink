@@ -1,0 +1,14 @@
+services:
+  oepl:
+    build: .
+    ports:
+      - "8000:8000"
+    devices:
+      - "${CONBEE_DEVICE:-/dev/ttyACM0}:/dev/ttyACM0"
+    environment:
+      OEPL_PORT: /dev/ttyACM0
+      OEPL_CHANNEL: "25"
+      OEPL_MAC: "0200000000000001"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
