@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PaperLink RCP</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/dashboard.js" type="module"></script>
+</head>
+<body>
+  <h1>PaperLink RCP</h1>
+  <p id="status"></p>
+  <main id="tags"></main>
+
+  <template id="tag-template">
+    <article>
+      <h2></h2>
+      <p class="info"></p>
+      <div class="previews"></div>
+      <form class="settings">
+        <input name="alias" placeholder="Display name" aria-label="Display name">
+        <input name="interval" type="number" min="1" max="1440"
+               title="Check-in minutes" aria-label="Check-in minutes" value="1">
+        <button type="submit">Save settings</button>
+        <small aria-live="polite"></small>
+      </form>
+      <form class="image-upload">
+        <input name="file" type="file" accept="image/*" required aria-label="Image">
+        <label><input name="color" type="checkbox">Red</label>
+        <details>
+          <summary>Override hardware dimensions</summary>
+          <input name="width" type="number" placeholder="Width" aria-label="Width">
+          <input name="height" type="number" placeholder="Height" aria-label="Height">
+          <input name="rotation" type="number" value="270" placeholder="Rotation"
+                 aria-label="Rotation">
+        </details>
+        <button type="submit">Queue image</button>
+        <small aria-live="polite"></small>
+      </form>
+    </article>
+  </template>
+</body>
+</html>

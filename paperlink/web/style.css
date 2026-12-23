@@ -1,0 +1,44 @@
+body {
+  font: 15px system-ui, sans-serif;
+  background: #f3f5f7;
+  color: #24313c;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+article {
+  background: white;
+  border: 1px solid #dce1e6;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+}
+
+button,
+input {
+  font: inherit;
+  margin: 5px;
+}
+
+button {
+  background: #234e62;
+  color: white;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+}
+
+small {
+  color: #607080;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+.previews img {
+  max-width: 45%;
+  margin: 8px;
+  image-rendering: pixelated;
+}

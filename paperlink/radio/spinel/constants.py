@@ -1,0 +1,27 @@
+"""Spinel command, property and capability identifiers."""
+
+# Commands
+RESET = 1
+GET = 2
+SET = 3
+IS = 6
+
+# Properties
+LAST_STATUS = 0
+PROTOCOL_VERSION = 1
+NCP_VERSION = 2
+CAPS = 5
+HWADDR = 8
+PHY_ENABLED = 0x20
+PHY_CHAN = 0x21
+PHY_CHAN_SUPPORTED = 0x22
+MAC_RAW_STREAM_ENABLED = 0x37
+MAC_PROMISCUOUS_MODE = 0x38
+PHOSCON_RX_ON_WHEN_IDLE = 0x3B
+STREAM_RAW = 0x71
+
+# Capabilities and status values
+CAP_CONFIG_RADIO = 34
+CAP_MAC_RAW = 513
+RESET_STATUS_RANGE = range(112, 121)
+PROPERTY_TIMEOUT_SECONDS = 3

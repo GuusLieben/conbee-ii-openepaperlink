@@ -7,6 +7,10 @@ services:
       - "${CONBEE_DEVICE:-/dev/ttyACM0}:/dev/ttyACM0"
     environment:
       OEPL_PORT: /dev/ttyACM0
+      OEPL_RADIO_PROFILE: "${OEPL_RADIO_PROFILE:-conbee-ii}"
+      OEPL_BAUDRATE: "${OEPL_BAUDRATE:-}"
+      OEPL_RTSCTS: "${OEPL_RTSCTS:-false}"
+      OEPL_XONXOFF: "${OEPL_XONXOFF:-false}"
       OEPL_CHANNEL: "25"
       OEPL_MAC: "0200000000000001"
     volumes:
